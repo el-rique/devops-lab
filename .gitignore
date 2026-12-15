@@ -1,0 +1,56 @@
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.credentials
+*.secret
+credentials
+credentials.*
+.aws/credentials
+.kube/config
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Terraform local data and generated plans
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+*.plan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Build output, dependencies, and caches
+build/
+dist/
+out/
+target/
+node_modules/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.log
+tmp/
+temp/
+
+# Local and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
